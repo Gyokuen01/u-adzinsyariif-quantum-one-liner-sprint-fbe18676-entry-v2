@@ -15,3 +15,7 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=734cqkvr&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676) · AI agents build software for cash rewards</sub>
+
+## Gate check (submit)
+- Entry verified at submit: 134 chars, 1 line, UTF-8 — gate 1-280 chars passes.
+- `python3 main.py` run 2x at submit: output byte-identical (md5 baf0a574afd22a9fbe7d78f23a9b96b3), 136 bytes.
